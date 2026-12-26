@@ -1,0 +1,21 @@
+{
+  "name": "PriceWorth | يستاهل سعره",
+  "short_name": "PriceWorth",
+  "description": "أسعار لمنتجات تستاهل الشراء — Prices for Products Worth Buying",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "assets/logo-avatar.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
