@@ -114,8 +114,8 @@ window.PRICEWORTH_PRODUCTS = [
       en: "Minimalist Structured Crossbody Bag"
     },
     reason: {
-      ar: "تصميم راقٍ بلون بني كونياك يناسب الإطلالات اليومية والرسمية بسعر أقل من 20 دولاراً.",
-      en: "Timeless cognac structured silhouette that elevates daily outfits for under $20."
+      ar: "تصميم راقٍ بلون بني كونياك يناسب الإطلالات اليومية والرسمية بسعر اقتصادي مميز.",
+      en: "Timeless cognac structured silhouette that elevates daily outfits at a budget-friendly price."
     },
     highlights: {
       ar: [

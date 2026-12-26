@@ -1001,6 +1001,10 @@ button {
   gap: 6px;
 }
 
+.modal-body .card-category-rating {
+  padding-inline-end: 46px;
+}
+
 .affiliate-preview-box {
   background: var(--surface-soft);
   border: 1px solid var(--border);
@@ -1008,12 +1012,15 @@ button {
   padding: 10px 12px;
   font-size: 0.78rem;
   color: var(--text-muted);
-  word-break: break-all;
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 .affiliate-preview-box code {
   color: var(--primary);
   font-weight: 700;
+  overflow-wrap: anywhere;
+  word-break: break-all;
 }
 
 .info-modal-body {

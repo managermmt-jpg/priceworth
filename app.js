@@ -329,7 +329,7 @@
     el.innerHTML = `
       <div class="spotlight-media">
         <img src="${spot.image}" alt="${spot.title[state.lang] || spot.title.en || spot.title.ar}" />
-        <span class="spotlight-badge">${dict.spotlightBadge} • -${discountPct(spot)}%</span>
+        <span class="spotlight-badge">${dict.spotlightBadge} • <span dir="ltr">-${discountPct(spot)}%</span></span>
         <span class="spotlight-store">${spot.store}</span>
       </div>
       <div class="spotlight-title">${spot.title[state.lang] || spot.title.en || spot.title.ar}</div>
