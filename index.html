@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="emerald">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PriceWorth | يستاهل سعره — أسعار لمنتجات تستاهل الشراء</title>
+  <meta name="description" content="PriceWorth — Prices for Products Worth Buying. Curated daily price drops from Amazon, Shein, Noon & more in Arabic and English." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLogo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">PriceWorth</span>
+          <span class="brand-sub" data-i18n="brandSub">يستاهل سعره</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-pill-btn" id="savedFilterBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span data-i18n="savedBtn">المحفوظات</span>
+          <strong id="savedCount">0</strong>
+        </button>
+
+        <select id="currencySelect" class="control-select" aria-label="Currency">
+          <option value="USD">USD $</option>
+          <option value="SAR">SAR ر.س</option>
+          <option value="AED">AED د.إ</option>
+        </select>
+
+        <button type="button" class="lang-btn" id="langToggleBtn">
+          <span data-i18n="langBtn">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero-wrap">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-copy">
+            <p class="hero-eyebrow" data-i18n="heroEyebrow">PriceWorth • رصد يومي للخصومات الحقيقية</p>
+            <h1 class="hero-title" data-i18n="heroTitle">أسعار لمنتجات تستاهل الشراء</h1>
+            <p class="hero-desc" data-i18n="heroDesc">
+              نختار لك يومياً فقط المنتجات الأعلى تقييماً والأكثر قيمة من أمازون وشي إن ونون وغيرها عند انخفاض أسعارها فعلياً — بلا خصومات وهمية.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" id="exploreDealsBtn">
+                <span data-i18n="heroCta">تصفّح أقوى العروض الآن</span>
+              </button>
+              <button type="button" class="btn-secondary-hero" id="howWePickBtn">
+                <span data-i18n="heroHow">كيف نختار المنتجات؟</span>
+              </button>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <strong>+46%</strong>
+                <span data-i18n="statDiscount">متوسط التوفير الفعلي</span>
+              </div>
+              <div class="metric-item">
+                <strong>4.6★+</strong>
+                <span data-i18n="statRating">الحد الأدنى للتقييم</span>
+              </div>
+              <div class="metric-item">
+                <strong>Amazon · Shein · Noon</strong>
+                <span data-i18n="statProducts">منتجات مختارة بدقة</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-spotlight" id="heroSpotlight" role="button" tabindex="0"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="catalog-section" id="dealsSection">
+      <div class="container">
+        <div class="toolbar">
+          <div class="category-tabs" role="tablist">
+            <button type="button" class="tab-btn active" data-category="all" id="tabAll"><span data-i18n="catAll">عروض اليوم (الكل)</span><span class="tab-count" id="countAll">0</span></button>
+            <button type="button" class="tab-btn" data-category="electronics" id="tabElectronics"><span data-i18n="catElectronics">الإلكترونيات والأجهزة</span><span class="tab-count" id="countElectronics">0</span></button>
+            <button type="button" class="tab-btn" data-category="fashion" id="tabFashion"><span data-i18n="catFashion">الأزياء والجمال</span><span class="tab-count" id="countFashion">0</span></button>
+            <button type="button" class="tab-btn" data-category="home" id="tabHome"><span data-i18n="catHome">المنزل والمطبخ</span><span class="tab-count" id="countHome">0</span></button>
+          </div>
+
+          <div class="search-controls">
+            <div class="search-box">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input id="searchInput" class="search-input" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن منتج، سماعة، حقيبة، قلاية..." />
+            </div>
+
+            <select id="storeFilter" class="filter-select" aria-label="Store">
+              <option value="all" data-i18n="allStores">كل المتاجر</option>
+              <option value="Amazon">Amazon</option>
+              <option value="Shein">Shein</option>
+              <option value="Noon">Noon</option>
+            </select>
+
+            <select id="sortSelect" class="filter-select" aria-label="Sort">
+              <option value="discount" data-i18n="sortDiscount">الأعلى خصماً</option>
+              <option value="rating" data-i18n="sortRating">الأعلى تقييماً</option>
+              <option value="priceLow" data-i18n="sortPriceLow">الأقل سعراً</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="results-head">
+          <h2 class="results-title" id="resultsHeading">أقوى الصفقات التي تستاهل سعرها</h2>
+          <span class="results-count" id="resultsCount"></span>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+        <div class="load-more-wrap" id="loadMoreWrap" hidden>
+          <span class="load-more-meta" id="loadMoreMeta"></span>
+          <div class="load-more-progress"><span id="loadMoreBar" style="width: 0%;"></span></div>
+          <button type="button" class="btn-load-more" id="loadMoreBtn" data-i18n="loadMoreBtn">عرض المزيد من المنتجات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section" id="trustSection">
+      <div class="container">
+        <h2 class="trust-heading" data-i18n="whyTitle">لماذا يثق المتسوقون في PriceWorth؟</h2>
+        <div class="trust-grid">
+          <div class="trust-item">
+            <span class="trust-num">1</span>
+            <h3 data-i18n="why1Title">نرفض الخصومات الوهمية</h3>
+            <p data-i18n="why1Desc">نراجع السعر الحقيقي قبل العرض حتى لا تشتري إلا عند هبوط سعر فعلي ومضمون.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">2</span>
+            <h3 data-i18n="why2Title">الأعلى تقييماً فقط</h3>
+            <p data-i18n="why2Desc">لا نعرض أي منتج قبل التحقق من تقييمات المشترين الفعليين وجودة التقييم.</p>
+          </div>
+          <div class="trust-item">
+            <span class="trust-num">3</span>
+            <h3 data-i18n="why3Title">شراء مباشر وآمن</h3>
+            <p data-i18n="why3Desc">يتم الشراء مباشرة من المتجر الرسمي مثل أمازون أو شي إن أو نون بكل أمان.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div data-i18n="footerNote">PriceWorth | يستاهل سعره — أسعار لمنتجات تستاهل الشراء من أشهر المتاجر العالمية.</div>
+        <div class="footer-links">
+          <button type="button" data-info="about" data-i18n="linkAbout">عن الموقع</button>
+          <button type="button" data-info="disclosure" data-i18n="linkDisclosure">إفصاح العمولة</button>
+          <button type="button" data-info="privacy" data-i18n="linkPrivacy">الخصوصية</button>
+        </div>
+      </div>
+      <p class="footer-disclosure" data-i18n="disclosure">
+        إفصاح شفاف: يحتوي هذا الموقع على روابط تسويق بالعمولة (Affiliate Links). عند شرائك من خلال هذه الروابط، قد نحصل على عمولة بسيطة من المتجر دون أي تكلفة إضافية عليك. الأسعار والتوافر قابلان للتغيير في المتجر الأصلي.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

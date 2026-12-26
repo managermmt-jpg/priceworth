@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://managermmt-jpg.github.io/priceworth/sitemap.xml
